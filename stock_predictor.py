@@ -357,7 +357,7 @@ with tab_chat:
 
     try:
         # ✅ Initialize Gemini Client
-        client = genai.Client(api_key=)
+        client = genai.Client(api_key= "AIzaSyC2jh90m267UZEvJe3sXNMPQVHep7Qoe6g")
     except Exception as e:
         st.error(f"Failed to initialize Gemini Client: {e}")
         # Use st.stop() if the client cannot be initialized
@@ -507,3 +507,4 @@ mini.update_layout(
 with st.sidebar:
     st.subheader("Close Price")
     st.plotly_chart(mini, use_container_width=True)
+
